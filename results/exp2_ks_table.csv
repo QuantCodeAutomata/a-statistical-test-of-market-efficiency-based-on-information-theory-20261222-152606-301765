@@ -1,0 +1,13 @@
+n,ks_single_run,ks_mean,ks_std,frac_below_5pct_line,paper,verdict_single,verdict_mean
+10,0.24709,0.20683,0.01383,0.00000,0.09900,not reproduced,not reproduced
+20,0.11097,0.11248,0.01270,0.00000,0.08500,partially reproduced,partially reproduced
+40,0.06322,0.06890,0.00988,0.00000,0.07100,reproduced,reproduced
+60,0.05484,0.05502,0.01014,0.13000,0.05400,reproduced,reproduced
+80,0.04102,0.04724,0.00991,0.39000,0.04200,reproduced,reproduced
+150,0.03980,0.03739,0.00828,0.73000,0.03600,reproduced,reproduced
+200,0.02687,0.03613,0.00982,0.75500,0.03000,reproduced,reproduced
+300,0.04377,0.03237,0.00824,0.87000,0.02600,partially reproduced,reproduced
+400,0.01853,0.03156,0.00824,0.92000,0.02500,reproduced,reproduced
+600,0.02366,0.02907,0.00844,0.93500,0.02600,reproduced,reproduced
+800,0.02557,0.02912,0.00864,0.89500,0.02700,reproduced,reproduced
+1000,0.01828,0.02857,0.00842,0.93000,0.02500,reproduced,reproduced

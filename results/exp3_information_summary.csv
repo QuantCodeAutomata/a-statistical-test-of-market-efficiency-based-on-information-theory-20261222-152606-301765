@@ -1,0 +1,6 @@
+asset,symbol,data_source,first_date,last_date,n_dates,min_info,mean_info,max_info
+CAC 40,^FCHI,yahoo,2021-05-26,2021-12-31,158,0.00797,0.05322,0.10974
+Russell 2000,^RUT,yahoo,2021-05-27,2021-12-31,152,0.00014,0.00781,0.02249
+Perficient,PRFT,massive,2021-05-27,2021-12-31,152,0.01666,0.04731,0.08434
+BTC/USD,X:BTCUSD,massive,2021-04-11,2021-12-31,265,0.00075,0.01495,0.05858
+Russell 2000 (IWM ETF),IWM,massive,2021-05-27,2021-12-31,152,0.00014,0.00657,0.01976
