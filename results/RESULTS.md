@@ -74,8 +74,7 @@ reproduced (n = 20, 300), 1 not reproduced (n = 10); mean over repetitions 10 re
 reproduced (n = 10). The qualitative result holds: the statistic decreases with n, stays above 0.038 for n <= 60 on average, and
 stabilises around 0.03 for n >= 200; the average statistic is at or below the paper's 5 % line (0.038) from n = 150 on.
 The exact one-sample KS critical values for 1,000 draws are 0.0428, 0.0513, 0.0615 (5 %, 1 %, 0.1 %), against 0.038, 0.043, 0.049
-quoted in the paper; the paper's lines are drawn in the figure. Against the exact 5 % value, 0.0428, the mean statistic is below the line from n = 80
-(0.047 is slightly above; 0.037 at n = 150). The value at n = 10 (0.21 against 0.099) is not explained: with the estimator
+quoted in the paper; the paper's lines are drawn in the figure. Against the exact 5 % value, 0.0428, the mean statistic is below the line from n = 150 on (0.037) and above it at n = 80 (0.047). The value at n = 10 (0.21 against 0.099) is not explained: with the estimator
 normalised by n - L (the only normalisation for which the prefix probabilities sum to one) a series of 10 draws gives
 nine (prefix, suffix) pairs and a strongly discrete distribution of `I_hat^2`, hence a large KS distance to a continuous law; a slice test of
 the alternative normalisation n_i / n made the statistic larger (0.55), so the cause of the gap was not identified.
@@ -101,17 +100,15 @@ rates differ from the paper's by at most 1.3 points. The BTC/USD rate differs by
 against 11 in the paper, and its relative gap (55 %) exceeds 50 %, so the verdict is partially reproduced rather than reproduced.
 Information levels (`exp3_information_summary.csv`): mean 0.053 (CAC 40, range 0.008-0.110), 0.047 (Perficient, 0.017-0.084),
 0.0078 (Russell 2000, 0.0001-0.022), 0.0149 (BTC/USD, 0.0008-0.059). Russell 2000 and BTC/USD have lower information than CAC 40 and
-Perficient, as in the paper. The paper's CAC 40 range of about 0.018-0.068 is narrower than ours (0.008-0.110); the paper's range
-refers to the dates it lists, not to the whole period, so this is not a contradiction. The CAC 40 figures at individual dates
+Perficient, as in the paper. The CAC 40 figures at individual dates
 and the rank reversal between CAC 40 and Perficient were not compared date by date.
 Sensitivity: the IWM ETF in place of the Russell 2000 index gives no rejection at any level (mean 0.0066).
 
 ## Deviations from the paper
 
 - Data source: the paper does not name its provider. Perficient (PRFT, dividend-adjusted) and BTC/USD (X:BTCUSD) come from the
-  QuantX Dataloader with `data_source = massive`; the Dataloader flags that BTC/USD is loaded as a single symbol without
-  adjustment, which does not matter for a crypto close. The CAC 40 (^FCHI) and Russell 2000 (^RUT) levels come from Yahoo
-  Finance, because Massive index symbols (I:FCHI, I:RUT) are not authorised (NOT_AUTHORIZED) and the Dataloader does not serve Yahoo index symbols. These two
+  QuantX Dataloader with `data_source = massive`. The CAC 40 (^FCHI) and Russell 2000 (^RUT) levels come from Yahoo
+  Finance, because Massive index symbols (I:FCHI, I:RUT) are not authorised and the Dataloader does not serve Yahoo index symbols. These two
   series differ in source from the other two. Whether the paper uses adjusted or raw closes is not stated; dividend-adjusted closes
   are used for PRFT (an increase indicator can differ from the raw close on ex-dividend dates).
 - Sample: first estimation dates are 26 May 2021 (CAC 40), 27 May 2021 (Russell 2000, Perficient) and 11 April 2021 (BTC/USD);
